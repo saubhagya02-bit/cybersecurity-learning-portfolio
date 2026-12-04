@@ -161,19 +161,6 @@ I learned that SIEM, IDS/IPS, EDR, XDR, and SOAR have different purposes and lim
 
 Selecting defensive technologies requires consideration of the organisation's actual needs, available resources, privacy responsibilities, and ability to operate the tools effectively.
 
-## Preparation for Week 10
-
-Week 9 provided a foundation for the practical SIEM and detection work planned for Week 10.
-
-Two useful log sources for further investigation are:
-
-1. **Ubuntu authentication logs:** These can provide information about login activity, privilege-related operations, and authentication events.
-2. **Ubuntu system journal:** This can provide information about system services, application activity, warnings, and errors.
-
-The next step is to understand how events can be collected, searched, filtered, and analysed to develop detection hypotheses.
-
-I also need to understand how detection rules, thresholds, time windows, and false positives affect the quality of security alerts.
-
 ## Final Reflection
 
 Overall, Week 9 improved my understanding of how security operations connect architecture, monitoring, event analysis, and incident response.
