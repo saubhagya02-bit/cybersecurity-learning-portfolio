@@ -12,7 +12,7 @@ The main learning resource was **Microsoft Security 101**, covering security fun
 
 ## Concepts Studied
 
-### 1 Cybersecurity Fundamentals
+### 1. Cybersecurity Fundamentals
 
 Cybersecurity is the practice of protecting computer systems, networks, devices and information from unauthorised access, damage, theft and other digital threats.
 
@@ -30,7 +30,7 @@ I also studied three additional security concepts:
 
 These principles help organisations establish the security requirements for their systems and information.
 
-### 2 Cybersecurity Threats and Risk Management
+### 2. Cybersecurity Threats and Risk Management
 
 I studied common cybersecurity threats, including:
 
@@ -56,7 +56,7 @@ Important risk management terminology:
 
 I learned that identifying a vulnerability does not automatically mean that an incident has occurred. Risk assessment requires considering the likelihood and potential impact of a threat.
 
-### 3 Security Controls
+### 3. Security Controls
 
 Security controls are safeguards used to protect organisational systems and information.
 
@@ -78,7 +78,7 @@ I also reviewed three control functions:
 
 An effective security strategy uses multiple types of controls rather than depending on a single security mechanism.
 
-### 4 Identity and Access Management (IAM)
+### 4. Identity and Access Management (IAM)
 
 Identity and Access Management is concerned with managing digital identities and controlling access to organisational resources.
 
@@ -102,7 +102,7 @@ I also explored identity security capabilities:
 
 These concepts are important for protecting organisational accounts, applications and sensitive resources.
 
-### 5 Zero Trust Security
+### 5. Zero Trust Security
 
 Zero Trust is a security approach based on the principle that no user, device or application should automatically be trusted.
 
@@ -118,7 +118,7 @@ Important Zero Trust principles include:
 
 I also studied network segmentation as a way to separate systems and restrict unnecessary communication between network segments.
 
-### 6 Network Security
+### 6. Network Security
 
 I revisited networking concepts and studied how they support enterprise security.
 
@@ -146,7 +146,7 @@ I also explored defensive network technologies:
 
 I understood that network security and identity security work together. Network boundaries alone are not sufficient to establish trust.
 
-### 7 Security Operations and SOC
+### 7. Security Operations and SOC
 
 Security Operations is responsible for monitoring, detecting, investigating and responding to cybersecurity threats and incidents.
 
@@ -172,7 +172,7 @@ I also learned about different security operations functions:
 
 Security operations differ from traditional IT operations. IT operations primarily focus on maintaining system functionality and availability, while security operations focus on identifying, investigating and reducing security risks.
 
-### 8 Security Logging and Centralised Monitoring
+### 8. Security Logging and Centralised Monitoring
 
 I studied the importance of collecting logs from different systems and applications.
 
@@ -198,7 +198,7 @@ Centralised log collection allows security teams to analyse events from multiple
 
 I also studied the purpose of SIEM platforms, which collect, aggregate, correlate and analyse security event information.
 
-### 9 Application Security
+### 9. Application Security
 
 I connected the application-security concepts studied in Weeks 5–8 with the Microsoft Security 101 material.
 
@@ -225,7 +225,7 @@ I also studied common application security tools and approaches:
 
 This reinforced the importance of integrating security throughout the software development lifecycle rather than treating security as a final testing activity.
 
-### 10 Infrastructure Security
+### 10. Infrastructure Security
 
 Infrastructure security focuses on protecting the underlying systems and services that support applications.
 
@@ -250,7 +250,7 @@ I learned that vulnerability management involves several stages:
 
 I also explored container security considerations, including image security, runtime isolation, network controls, access permissions, logging and secrets management.
 
-### 11 Data Security
+### 11. Data Security
 
 Data security focuses on protecting information from unauthorised access, disclosure, modification and destruction.
 
