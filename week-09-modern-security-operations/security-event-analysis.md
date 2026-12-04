@@ -8,7 +8,7 @@ The goal is to explain clearly what the evidence **does and does not establish**
 
 ## Environment
 
-- **Operating system:** Ubuntu Linux (GNOME desktop)
+- **Operating system:** Ubuntu Linux 
 - **Virtualisation platform:** Oracle VirtualBox
 - **Log sources:** systemd journal (`journalctl`), `/var/log/syslog`, `/var/log/auth.log`, and a directory listing of `/var/log`
 - **Investigation date:** 3 December 2026
