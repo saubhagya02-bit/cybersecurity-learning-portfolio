@@ -55,13 +55,15 @@ week-09-modern-security-operations/
 ├── reflection.md
 │
 └── screenshots/
-    ├── 01-journalctl-recent.png
-    ├── 02-var-log-listing.png
-    ├── 03-syslog-tail.png
-    └── 04-auth-log-tail.png
+    ├── 01-enterprise-security-architecture.png
+    ├── 02-journalctl-recent-part1.png
+    ├── 03-journalctl-recent-part1.png
+    └── 04-var-log-listing-part1.png
+    └── 05-var-log-listing-part2.png
+    └── 06-syslog-tail.png
+    └── 07-auth-log-tail.png
 ```
 
-*The screenshot filenames above are examples. Include only screenshots that correspond to commands actually executed and evidence actually collected.*
 
 ## Weekly Investigations
 
