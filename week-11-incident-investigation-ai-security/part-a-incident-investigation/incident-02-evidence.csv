@@ -1,0 +1,7 @@
+timestamp_utc,source,event_type,actor,target_user,previous_role,new_role,result,details
+2026-12-15T10:00:00+00:00,authentication,login,admin01,david,,,success,Administrator authenticated
+2026-12-15T10:02:00+00:00,application,role_change,admin01,david,standard_user,administrator,success,Role updated by admin01
+2026-12-15T10:03:00+00:00,application,admin_access,david,david,standard_user,administrator,success,Administrative dashboard accessed
+2026-12-15T10:05:00+00:00,application,settings_view,david,david,standard_user,administrator,success,Application settings viewed
+2026-12-15T10:08:00+00:00,audit,approval_check,admin01,david,,,not_found,No matching approval record in supplied dataset
+2026-12-15T10:10:00+00:00,authentication,login,david,david,,,success,New login session recorded
