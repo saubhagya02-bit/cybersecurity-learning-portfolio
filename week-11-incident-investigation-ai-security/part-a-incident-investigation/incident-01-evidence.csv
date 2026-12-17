@@ -1,0 +1,8 @@
+timestamp_utc,source,event_type,user,source_ip,resource,result,details
+2026-12-15T09:10:00+00:00,auth,login,charlie,192.0.2.12,account,failure,Incorrect password
+2026-12-15T09:10:30+00:00,auth,login,charlie,192.0.2.12,account,failure,Incorrect password
+2026-12-15T09:11:00+00:00,auth,login,charlie,192.0.2.12,account,failure,Incorrect password
+2026-12-15T09:11:30+00:00,auth,login,charlie,192.0.2.12,account,failure,Incorrect password
+2026-12-15T09:12:00+00:00,auth,login,charlie,192.0.2.12,account,failure,Incorrect password
+2026-12-15T09:14:00+00:00,auth,login,charlie,192.0.2.12,account,success,Authentication successful
+2026-12-15T09:15:00+00:00,application,resource_access,charlie,192.0.2.12,profile,success,Profile page accessed
