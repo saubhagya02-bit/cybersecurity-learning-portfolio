@@ -1,0 +1,3 @@
+# Mini SOC and Threat Detection Laboratory
+# Initial implementation uses Python standard-library modules.
+# No third-party packages are currently required.
