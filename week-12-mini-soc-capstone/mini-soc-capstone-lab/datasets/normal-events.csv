@@ -1,0 +1,9 @@
+event_id,timestamp,username,source_ip,event_type,status,source_role,target_role
+EVT001,2026-12-20T09:00:00,alice,192.0.2.10,login,success,,
+EVT002,2026-12-20T09:02:00,bob,192.0.2.11,login,success,,
+EVT003,2026-12-20T09:04:00,charlie,192.0.2.12,login,failure,,
+EVT004,2026-12-20T09:06:00,alice,192.0.2.10,logout,success,,
+EVT005,2026-12-20T09:08:00,bob,192.0.2.11,logout,success,,
+EVT006,2026-12-20T09:10:00,charlie,192.0.2.12,login,success,,
+EVT007,2026-12-20T09:12:00,david,192.0.2.13,login,success,,
+EVT008,2026-12-20T09:15:00,david,192.0.2.13,logout,success,,
