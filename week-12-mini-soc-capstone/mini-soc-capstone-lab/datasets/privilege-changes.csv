@@ -1,0 +1,5 @@
+event_id,timestamp,username,source_ip,event_type,status,source_role,target_role
+EVT301,2026-12-20T12:00:00,david,192.0.2.13,role_change,success,standard_user,administrator
+EVT302,2026-12-20T12:05:00,alice,192.0.2.10,role_change,success,standard_user,standard_user
+EVT303,2026-12-20T12:10:00,bob,192.0.2.11,login,success,,
+EVT304,2026-12-20T12:15:00,charlie,192.0.2.12,role_change,failure,standard_user,administrator
