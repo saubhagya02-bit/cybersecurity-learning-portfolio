@@ -1,14 +1,8 @@
 # 🛡️ Cybersecurity Learning Portfolio
 
-<p align="center">
-  <strong>Learn • Practise • Investigate • Explain • Document</strong>
-</p>
+\<p align="center">   \<strong>Learn • Practise • Investigate • Explain • Document\</strong> \</p>
 
-<p align="center">
-  A hands-on cybersecurity learning journey documenting practical exercises,
-  security concepts, network analysis, Linux fundamentals, web application
-  security, and security investigations.
-</p>
+\<p align="center">   A hands-on cybersecurity learning journey covering security foundations, networking, Linux, web application security, vulnerability investigation, defensive security, and security operations. \</p>
 
 ---
 
@@ -16,13 +10,13 @@
 
 Welcome to my Cybersecurity Learning Portfolio!
 
-I am a Software Engineering undergraduate at the University of Kelaniya, developing my cybersecurity knowledge through structured learning, practical exercises, and hands-on investigations.
+I am a Software Engineering undergraduate at the University of Kelaniya, developing my cybersecurity knowledge through structured learning, practical exercises, controlled investigations, and independent projects.
 
-This repository documents my progress as I explore cybersecurity fundamentals, network security, Linux system administration, packet analysis, web application security, vulnerability mechanisms, and security assessment techniques.
+This repository documents my learning journey across cybersecurity concepts, network analysis, Linux system administration, web application security, vulnerability mechanisms, defensive security practices, and security operations.
 
-Rather than focusing only on theory, I aim to understand how security concepts apply to real systems, practise them in controlled and authorised environments, analyse the results, and document my findings clearly.
+My approach is based on understanding how security concepts apply to real systems, practising in controlled and authorised environments, analysing technical evidence, and documenting findings clearly.
 
-**This repository is an ongoing learning project.** It currently documents my learning activities across Weeks 1–8. I will continue adding new weekly exercises, practical labs, tools, investigations, and security projects as I develop my skills.
+**This is an evolving learning portfolio.** It brings together my work across the 12-week cybersecurity learning programme. I will continue improving existing documentation, refining practical implementations, and adding new investigations and projects as I develop my skills.
 
 All practical security testing is conducted within my own lab environments or explicitly authorised training platforms.
 
@@ -31,17 +25,19 @@ All practical security testing is conducted within my own lab environments or ex
 ## 🎯 Learning Objectives
 
 - Understand fundamental cybersecurity concepts and security principles.
-- Identify assets, threats, vulnerabilities, and risks.
-- Develop a practical understanding of networking protocols and communication.
-- Use Wireshark to capture and analyse network traffic.
-- Practise Linux commands, system observation, and file permissions.
+- Identify assets, threats, vulnerabilities, risks, and appropriate security controls.
+- Develop practical knowledge of networking protocols and communication.
+- Capture and analyse network traffic using Wireshark.
+- Use Linux commands to inspect systems, users, processes, and permissions.
 - Perform basic network discovery in authorised lab environments.
 - Understand HTTP communication and web application architecture.
 - Investigate common web application vulnerability mechanisms.
-- Use Burp Suite to observe, inspect, and compare HTTP requests and responses.
+- Use Burp Suite to inspect and analyse HTTP requests and responses.
 - Evaluate security observations and recommend appropriate mitigations.
-- Interpret technical evidence carefully and document findings professionally.
-- Build a public portfolio demonstrating continuous cybersecurity learning.
+- Understand defensive security monitoring and security operations.
+- Develop Python-based security automation and event analysis skills.
+- Build reproducible security experiments and evaluate their results.
+- Communicate technical findings through structured reports and documentation.
 
 ---
 
@@ -49,12 +45,12 @@ All practical security testing is conducted within my own lab environments or ex
 
 ### Phase 1 — Cybersecurity Foundations (Weeks 1–4)
 
-| Week   | Learning Area                        | Practical Work                                                                               |
-| ------ | ------------------------------------ | -------------------------------------------------------------------------------------------- |
-| Week 1 | Security Foundations                 | Student Portal risk analysis, CIA triad, security controls, architecture and threat analysis |
-| Week 2 | Networking & Wireshark               | Networking fundamentals and ICMP, DNS, TCP, and TLS traffic observations                     |
-| Week 3 | Linux Foundations                    | Linux command journal, file permissions, and system observations                             |
-| Week 4 | Network Discovery & Traffic Analysis | Basic Nmap scanning, Wireshark packet investigation, and network traffic analysis report     |
+| Week   | Learning Area                        | Practical Work                                                                                |
+| ------ | ------------------------------------ | --------------------------------------------------------------------------------------------- |
+| Week 1 | Security Foundations                 | Student Portal risk analysis, CIA triad, security controls, architecture, and threat analysis |
+| Week 2 | Networking & Wireshark               | Networking fundamentals and ICMP, DNS, TCP, and TLS traffic observations                      |
+| Week 3 | Linux Foundations                    | Linux command journal, file permissions, and system observations                              |
+| Week 4 | Network Discovery & Traffic Analysis | Basic Nmap scanning, Wireshark packet investigation, and network traffic analysis report      |
 
 ### Phase 2 — Web Application Security (Weeks 5–8)
 
@@ -65,7 +61,60 @@ All practical security testing is conducted within my own lab environments or ex
 | Week 7 | Burp Suite & Request Analysis        | Proxy configuration, HTTP history, request inspection, Repeater, and controlled request comparison                                                  |
 | Week 8 | Professional Security Review         | Application scope, architecture analysis, normal behaviour, controlled security investigation, evidence evaluation, and remediation recommendations |
 
-**Progress:** Initial learning and practical documentation for Weeks 1–8. See the individual weekly folders for exercises, reports, and available evidence.
+### Phase 3 — Defensive Security & Security Operations (Weeks 9–11)
+
+This phase develops knowledge of defensive security practices, security monitoring, investigation, and related technologies.
+
+| Week        | Learning Area                        | Focus                                                                                                          |
+| ----------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Week 9      | Modern Security Operations           | Enterprise security architecture, security event analysis, defensive technology comparison, and reflection     |
+| Weeks 10–11 | Advanced Defensive Security Learning | Further security concepts, practical investigations, and preparation for an independent cybersecurity capstone |
+
+### Phase 4 — Independent Cybersecurity Capstone (Week 12)
+
+| Week    | Project                                  | Description                                                                                                                                                                                                                      |
+| ------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Week 12 | Mini SOC and Threat Detection Laboratory | A Python-based educational prototype that processes synthetic security events, validates records, detects selected suspicious activity patterns, generates alerts, creates incident timelines, and evaluates detection scenarios |
+
+The capstone brings together concepts from the earlier weeks through a reproducible defensive security project.
+
+---
+
+## 🚀 Featured Project — Mini SOC and Threat Detection Laboratory
+
+**Week 12 Independent Cybersecurity Capstone**
+
+The Mini SOC and Threat Detection Laboratory is a lightweight Python project that demonstrates how a basic security monitoring workflow can analyse event records and identify activity requiring further investigation.
+
+### Project objectives
+
+- Process structured security event records from CSV datasets.
+- Validate event data before analysis.
+- Detect selected authentication and privilege-related activity patterns.
+- Generate structured security alerts.
+- Create incident timelines to support investigation.
+- Evaluate detection behaviour using controlled test scenarios.
+
+### Detection use cases
+
+| Use Case | Detection Objective                                                            |
+| -------- | ------------------------------------------------------------------------------ |
+| UC-01    | Identify repeated authentication failures within a defined time window         |
+| UC-02    | Identify a successful login following repeated authentication failures         |
+| UC-03    | Identify a successful privilege change from `standard_user` to `administrator` |
+
+### Technologies
+
+- Python
+- CSV-based synthetic event datasets
+- Python standard library
+- `unittest` automated testing
+- Ubuntu Linux
+- Git and GitHub
+
+The project uses synthetic data and is intended for educational demonstration. It is not a production SIEM or a complete Security Operations Center platform.
+
+See [`week-12-mini-soc-capstone/`](week-12-mini-soc-capstone/) for the project documentation, implementation, datasets, tests, and reports.
 
 ---
 
@@ -77,125 +126,143 @@ cybersecurity-learning-portfolio/
 ├── README.md
 │
 ├── week-01-security-foundations/
-│   ├── README.md
-│   ├── risk-analysis.md
-│   ├── architecture-diagram.png
-│   └── reflection.md
-│
 ├── week-02-networking-wireshark/
-│   ├── README.md
-│   ├── wireshark-lab.md
-│   └── screenshots/
-│
 ├── week-03-linux-foundations/
-│   ├── README.md
-│   ├── command-journal.md
-│   ├── permissions-exercise.md
-│   ├── system-observation.md
-│   └── screenshots/
-│
 ├── week-04-network-discovery-traffic-analysis/
-│   ├── README.md
-│   ├── network-traffic-analysis-report.md
-│   ├── nmap-results.md
-│   └── screenshots/
 │
 ├── week-05-http-web-application-investigation/
-│   ├── README.md
-│   ├── learning-record.md
-│   ├── discussion-prompts.md
-│   ├── sequence-diagram.md
-│   ├── web-architecture.md
-│   ├── http-investigation.md
-│   └── screenshots/
-│
 ├── week-06-vulnerability-mechanisms/
-│   ├── README.md
-│   ├── learning-record.md
-│   ├── case-study-01-injection.md
-│   ├── case-study-02-access-control.md
-│   ├── discussion-prompts.md
-│   └── screenshots/
-│
 ├── week-07-burp-request-analysis/
-│   ├── README.md
-│   ├── learning-record.md
-│   ├── proxy-investigation.md
-│   ├── discussion-prompts.md
-│   └── screenshots/
-│
 ├── week-08-professional-security-review/
-│   ├── README.md
-│   ├── architecture-and-scope.md
-│   ├── review-checklist.md
-│   ├── security-review-report.md
-│   ├── reflection.md
-│   └── screenshots/
 │
-└── Future weekly folders and projects
+├── week-09-modern-security-operations/
+├── week-10-siem-threat-detection
+├── week-11-incident-investigation-ai-security
+│
+└── week-12-mini-soc-capstone/
+    ├── README.md
+    ├── requirements.txt
+    ├── .gitignore
+    ├── docs/
+    ├── src/
+    ├── datasets/
+    ├── tests/
+    ├── evidence/
+    ├── reports/
+    └── screenshots/
 ```
+
+Each weekly folder contains its relevant learning records, practical exercises, investigations, reports, and supporting evidence where applicable.
+
 ---
 
 ## 🧰 Tools and Technologies
 
-| Area                     | Tools and Concepts                                           |
-| ------------------------ | ------------------------------------------------------------ |
-| Security Fundamentals    | CIA Triad, risk assessment, security controls                |
-| Networking               | TCP/IP, DNS, HTTP/HTTPS, ports, TCP handshake                |
-| Network Analysis         | Wireshark, Nmap, packet analysis                             |
-| Operating Systems        | Linux, Ubuntu, Windows                                       |
-| Virtualisation           | Oracle VirtualBox                                            |
-| System Observation       | Linux commands, processes, listening ports, file permissions |
-| Web Application Security | OWASP, SQL injection, XSS, IDOR, access control              |
-| HTTP Investigation       | Browser DevTools, HTTP requests and responses                |
-| Security Testing         | Burp Suite Proxy, HTTP history, Repeater                     |
-| Training Platforms       | PortSwigger Web Security Academy                             |
-| Documentation            | Markdown, Git, GitHub                                        |
-| Future Learning          | Secure coding, security automation, DevSecOps                |
+| Area                            | Tools and Concepts                                                   |
+| ------------------------------- | -------------------------------------------------------------------- |
+| Security Fundamentals           | CIA Triad, risk assessment, security controls, threat modelling      |
+| Networking                      | TCP/IP, DNS, HTTP/HTTPS, ports, TCP handshake                        |
+| Network Analysis                | Wireshark, Nmap, packet analysis                                     |
+| Operating Systems               | Linux, Ubuntu, Windows                                               |
+| Virtualisation                  | Oracle VirtualBox                                                    |
+| System Observation              | Linux commands, processes, listening ports, file permissions         |
+| Web Application Security        | OWASP, SQL injection, XSS, IDOR, access control                      |
+| HTTP Investigation              | Browser DevTools, HTTP requests and responses                        |
+| Security Testing                | Burp Suite Proxy, HTTP history, Repeater                             |
+| Training Platforms              | PortSwigger Web Security Academy                                     |
+| Defensive Security              | Security event analysis, monitoring concepts, incident investigation |
+| Security Automation             | Python, CSV processing, event validation, detection rules            |
+| Testing                         | Python `unittest`, test scenarios, boundary-condition testing        |
+| Documentation & Version Control | Markdown, Git, GitHub                                                |
 
 ---
 
 ## 🔍 Key Learning Outcomes
 
-Through the first eight weeks, I have been developing practical knowledge in the following areas:
+### Security Foundations and Networking
 
-### Security Foundations & Networking
+- Explain confidentiality, integrity, and availability.
+- Distinguish assets, threats, vulnerabilities, and risks.
+- Understand authentication, authorisation, and security controls.
+- Observe ICMP, DNS, TCP, and TLS traffic using Wireshark.
+- Understand the TCP three-way handshake.
+- Perform basic network discovery in an authorised virtual lab.
 
-- Explaining confidentiality, integrity, and availability.
-- Distinguishing assets, threats, vulnerabilities, and risks.
-- Understanding authentication and authorisation.
-- Observing ICMP, DNS, TCP, and TLS traffic using Wireshark.
-- Understanding the TCP three-way handshake.
+### Linux and System Administration
 
-### Linux & Network Analysis
-
-- Inspecting Linux users, network configuration, processes, and listening sockets.
-- Comparing Linux file permissions such as `600` and `644`.
-- Performing basic Nmap scans against my own Ubuntu virtual machine.
-- Comparing network scan results with local listening-port information.
-- Documenting packet evidence and distinguishing observations from assumptions.
+- Inspect Linux users, network configuration, processes, and listening sockets.
+- Understand Linux file permissions and access restrictions.
+- Use command-line tools for basic system observation.
+- Compare network discovery results with local listening-port information.
 
 ### Web Application Security
 
-- Understanding HTTP requests, responses, status codes, and headers.
-- Exploring web application architecture and browser-to-server communication.
-- Investigating common vulnerability mechanisms such as SQL injection, XSS, and broken access control.
-- Understanding how an intercepting proxy works.
-- Using Burp Suite to inspect and compare HTTP requests and responses.
-- Performing controlled investigations in authorised training environments.
-- Connecting security observations with potential impact and remediation recommendations.
+- Understand HTTP requests, responses, status codes, and headers.
+- Explore web application architecture and browser-to-server communication.
+- Investigate common vulnerability mechanisms such as SQL injection, XSS, and broken access control.
+- Use Burp Suite to inspect and compare HTTP requests and responses.
+- Evaluate observations and identify appropriate security improvements.
 
-These outcomes reflect my learning and practice so far. I will continue improving my technical understanding through further exercises and investigations.
+### Defensive Security and Security Operations
+
+- Understand the purpose of security monitoring and event analysis.
+- Examine security event records and identify activity requiring investigation.
+- Understand how detection rules can identify selected event patterns.
+- Generate alerts and construct incident timelines.
+- Test detection logic using normal, suspicious, and boundary-condition scenarios.
+- Evaluate implementation results and document limitations.
+
+### Security Development and Documentation
+
+- Build a small Python-based security analysis application.
+- Organise code into reusable modules.
+- Write automated tests for application components.
+- Document implementation decisions, test results, and recommendations.
+- Maintain a structured technical portfolio using Git and GitHub.
 
 ---
 
-## 📈 Progress and Future Updates
+## 🧪 Learning Methodology
 
-This portfolio will evolve as I continue learning.
+My learning process follows five stages:
 
-I plan to add new weekly folders, practical exercises, security reports, screenshots, and projects. Existing documentation may also be improved as I gain a deeper understanding of the concepts and tools.
+1. **Learn** — Understand the relevant security concepts and technologies.
+2. **Practise** — Apply the concepts in a controlled laboratory environment.
+3. **Investigate** — Observe system behaviour, inspect evidence, and analyse results.
+4. **Explain** — Interpret findings and understand their security implications.
+5. **Document** — Record procedures, results, limitations, and lessons learned.
 
-My goal is to build a structured record of my cybersecurity learning journey and demonstrate my ability to understand security concepts, investigate technical behaviour, evaluate evidence, and communicate findings professionally.
+This methodology helps connect theoretical knowledge with practical cybersecurity skills.
+
+---
+
+## 📈 Progress and Future Improvements
+
+This portfolio represents my ongoing development in cybersecurity.
+
+Future improvements may include:
+
+- Expanding the Mini SOC project with additional detection scenarios.
+- Exploring structured security log formats and real-world defensive monitoring concepts.
+- Improving automated testing and detection evaluation.
+- Exploring security dashboards and visual reporting.
+- Developing secure coding and DevSecOps knowledge.
+- Adding further practical projects and investigations.
+- Improving existing reports and documentation as my understanding grows.
+
+My goal is to build a structured record of my learning and demonstrate my ability to understand security concepts, investigate technical behaviour, evaluate evidence, develop practical solutions, and communicate findings professionally.
+
+---
+
+## 🔐 Ethical Scope
+
+All practical activities in this portfolio are intended for educational and defensive security purposes.
+
+- Testing is limited to systems I own or environments where I have explicit authorisation.
+- Training-platform exercises are conducted within their permitted scope.
+- Synthetic datasets are used in the Mini SOC capstone.
+- Sensitive information, credentials, and private data should not be published.
+- Security observations are interpreted carefully rather than automatically treated as proof of malicious activity.
 
 ---
 
@@ -205,6 +272,6 @@ My goal is to build a structured record of my cybersecurity learning journey and
 
 ---
 
-<p align="center">
-  <strong>Learning cybersecurity one concept, one lab, and one investigation at a time. 🚀</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Learning cybersecurity one concept, one lab, and one investigation at a time. 🚀\</strong>
+\</p>
